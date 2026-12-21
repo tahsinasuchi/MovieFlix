@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #141414;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    background: #111;
+}
+
+.logo {
+    color: #e50914;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #e50914;
+}
+
+.profile {
+    background: #333;
+    padding: 10px 18px;
+    border-radius: 5px;
+}
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    padding: 50px 7%;
+    background: linear-gradient(to right, #141414 20%, transparent 100%), linear-gradient(to top, #141414, transparent 60%), url("https://image.tmdb.org/t/p/original/x2LSRK2Cm7MZhjluni1msVJ3wDF.jpg") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.featured-label {
+    color: #e50914;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 12px 0;
+}
+
+.hero-description {
+    line-height: 1.7;
+    color: #ddd;
+}
+
+.play-button {
+    background: #e50914;
+    color: white;
+    border: none;
+    padding: 13px 24px;
+    margin-top: 15px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.play-button:hover {
+    background: #b20710;
+}
+
+.movie-section {
+    padding: 30px 5%;
+}
+
+.movie-section h2 {
+    font-size: 25px;
+}
+
+.movie-list {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 15px 0 25px;
+}
+
+.movie-card {
+    flex: 0 0 180px;
+    background: #222;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.movie-info {
+    padding: 10px;
+}
+
+.movie-info h3 {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.movie-info p {
+    font-size: 13px;
+    color: #ccc;
+    margin: 7px 0;
+}
+
+.search-input {
+    width: 100%;
+    max-width: 350px;
+    padding: 12px;
+    margin: 10px 0 20px;
+    border: 1px solid #555;
+    border-radius: 5px;
+    background: #222;
+    color: white;
+    font-size: 15px;
+}
+
+.search-input:focus {
+    outline: 2px solid #e50914;
+}
